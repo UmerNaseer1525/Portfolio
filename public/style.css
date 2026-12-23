@@ -184,14 +184,16 @@ h1 b, .heading-dot { color: var(--pink); }
 section { padding-block: var(--section-space); scroll-margin-top: 4.5rem; }
 .section-kicker { margin-bottom: .7rem; color: var(--cyan); font-size: .78rem; text-transform: uppercase; }
 h2 { margin-bottom: 1.6rem; font-size: clamp(2.1rem, 5vw, 3.7rem); letter-spacing: -.06em; line-height: 1.08; }
-.filters { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: 1.5rem; }
+.filters { display: flex; flex-wrap: nowrap; gap: .45rem; margin-bottom: 1.5rem; overflow-x: auto; padding: 2px 2px .5rem; scrollbar-width: thin; -webkit-overflow-scrolling: touch; }
 .filters button {
-  min-height: 44px;
-  padding: .5rem 1rem;
+  min-height: 36px;
+  flex: 0 0 auto;
+  padding: .3rem .75rem;
   border: 1px solid var(--line);
   border-radius: 99px;
   background: #ffffff04;
   color: var(--muted);
+  font-size: .9rem;
   cursor: pointer;
   transition: color .2s ease, border-color .2s ease, background .25s ease, transform .2s ease;
 }
