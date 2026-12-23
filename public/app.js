@@ -80,14 +80,32 @@ $('.stage').onpointermove = e => {
   screen.style.transform = `rotateY(${(e.clientX - r.x - r.width / 2) / 30}deg) rotateX(${(r.y + r.height / 2 - e.clientY) / 30}deg)`;
 };
 $('.stage').onpointerleave = () => screen.style.transform = '';
+if (new URLSearchParams(location.search).get('success') === 'true') $('#status').textContent = 'Message sent.';
 $('#form').onsubmit = async e => {
   e.preventDefault();
   const form = e.target, button = form.querySelector('button'), status = $('#status');
   button.disabled = true; status.textContent = 'Sending…';
   try {
-    const r = await fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.fromEntries(new FormData(form))) });
-    const d = await r.json();
-    if (!r.ok) throw new Error(d.error);
+    let response = await fetch('/api/contact', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(Object.fromEntries(new FormData(form)))
+    });
+    const contentType = response.headers.get('content-type') || '';
+    if ((response.status === 404 || response.status === 405) && !contentType.includes('json')) {
+      const body = new URLSearchParams(new FormData(form));
+      body.set('form-name', 'contact');
+      response = await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: body.toString()
+      });
+      if (!response.ok) throw new Error('Message not sent. Try again.');
+    } else {
+      const result = contentType.includes('json') ? await response.json() : null;
+      if (!response.ok) throw new Error(result?.error || 'Message not sent. Try again.');
+      if (!result) throw new Error('The contact service returned an unexpected response.');
+    }
     form.reset(); status.textContent = 'Message sent.';
   } catch (err) { status.textContent = err.message || 'Message not sent. Try again.'; }
   button.disabled = false;
