@@ -1,6 +1,21 @@
 [
-{"title":"Signalpath","type":"AI","text":"AI-driven sales automation with separate workspaces for reps, cold callers and admins.","tags":["SaaS","In progress"],"url":""},
-{"title":"Mart Sentinel","type":"AI","text":"Retail anomaly detection combining point-of-sale records with CCTV footage.","tags":["Final year project","React prototype"],"url":""},
-{"title":"Virtual try-on store","type":"Web","text":"Clothing store with virtual try-on and local payment options.","tags":["MERN","Socket.io"],"url":""},
-{"title":"Lead generation app","type":"Web","text":"Lead generation with a visual view of its automation pipeline.","tags":["n8n","Automation"],"url":""}
+  {
+    "title": "Explore Pakistan",
+    "type": "Web",
+    "text": "A full-stack travel discovery and trip-planning platform for exploring destinations across Pakistan.",
+    "details": "Built with a responsive React interface and a Node.js/Express REST API. Features include user registration and login, an interest quiz, personalized recommendations, trip budget planning, saved travel history, souvenir browsing, safety information, and an admin dashboard for managing content and users. Deployed to Vercel (frontend) and Render (API). Accuracy note: the deployed /api/destinations endpoint currently returns an empty list; seed destination records before presenting live destination browsing as populated and working.",
+    "tags": [
+      "Full-Stack Development",
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "REST API",
+      "SQLite",
+      "Authentication",
+      "Responsive Web Design",
+      "Deployment"
+    ],
+    "url": "https://explore-pakistan-blush.vercel.app/",
+    "image": "/images/explore-pakistan.jpg"
+  }
 ]

@@ -40,6 +40,14 @@ function openProject(project) {
 function draw(filter = 'All') {
   $('#grid').replaceChildren(...projects.filter(p => filter === 'All' || p.type === filter).map(p => {
     const card = el('article', '');
+    if (p.image) {
+      const preview = document.createElement('img');
+      preview.className = 'project-preview';
+      preview.src = p.image;
+      preview.alt = `${p.title} screenshot`;
+      preview.loading = 'lazy';
+      card.append(preview);
+    }
     const type = el('div', p.type === 'AI' ? '🤖 AI project' : '🌐 Web project');
     type.className = 'project-type';
     const tags = el('div', '');
