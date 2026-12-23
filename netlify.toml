@@ -1,2 +1,3 @@
 [build]
+  command = "cp data/projects.json public/projects.json"
   publish = "public"

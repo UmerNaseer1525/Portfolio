@@ -59,7 +59,13 @@ $('.dialog-close').addEventListener('click', () => projectDialog.close());
 projectDialog.addEventListener('click', e => {
   if (e.target === projectDialog) projectDialog.close();
 });
-fetch('/api/projects').then(r => { if (!r.ok) throw 0; return r.json(); })
+const fetchProjects = async path => {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(`Could not load projects from ${path}.`);
+  return response.json();
+};
+fetchProjects('/api/projects')
+  .catch(() => fetchProjects('/projects.json'))
   .then(d => { projects = d; draw(); })
   .catch(() => $('#grid').textContent = 'Projects could not load. Refresh to try again.');
 document.querySelectorAll('[data-f]').forEach(b => b.onclick = () => {
