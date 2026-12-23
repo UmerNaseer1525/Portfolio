@@ -17,5 +17,19 @@
     ],
     "url": "https://explore-pakistan-blush.vercel.app/",
     "image": "/images/explore-pakistan.png"
+  },
+  {
+    "title": "Track Pro",
+    "type": "Web",
+    "text": "A project for tracking progress and staying organized. More details coming soon.",
+    "details": "Draft project entry. Add the final description, technologies, and project link when ready.",
+    "tags": []
+  },
+  {
+    "title": "Prompt Shield",
+    "type": "AI",
+    "text": "A project exploring safer AI prompt workflows. More details coming soon.",
+    "details": "Draft project entry. Add the final description, technologies, and project link when ready.",
+    "tags": []
   }
 ]
