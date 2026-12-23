@@ -1,0 +1,6 @@
+[
+{"title":"Signalpath","type":"AI","text":"AI-driven sales automation with separate workspaces for reps, cold callers and admins.","tags":["SaaS","In progress"],"url":""},
+{"title":"Mart Sentinel","type":"AI","text":"Retail anomaly detection combining point-of-sale records with CCTV footage.","tags":["Final year project","React prototype"],"url":""},
+{"title":"Virtual try-on store","type":"Web","text":"Clothing store with virtual try-on and local payment options.","tags":["MERN","Socket.io"],"url":""},
+{"title":"Lead generation app","type":"Web","text":"Lead generation with a visual view of its automation pipeline.","tags":["n8n","Automation"],"url":""}
+]

@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Inbox</title><link rel="stylesheet" href="style.css">
+<main class="wrap"><section><h2>Inbox</h2><form id="f"><input type="password" id="k" placeholder="Admin key" aria-label="Admin key" required><button>Open inbox</button></form><div class="grid" id="out" style="margin-top:2rem"></div></section></main>
+<script>
+f.onsubmit = async e => {
+  e.preventDefault();
+  const r = await fetch('/api/messages', { headers: { 'x-admin-key': k.value } });
+  const d = await r.json();
+  if (!r.ok) return out.textContent = d.error;
+  out.replaceChildren(...d.reverse().map(m => {
+    const a = document.createElement('article');
+    for (const t of [m.name, m.email, m.message, new Date(m.date).toLocaleString()]) a.append(Object.assign(document.createElement('p'), { textContent: t }));
+    return a;
+  }));
+  if (!d.length) out.textContent = 'No messages yet.';
+};
+</script>

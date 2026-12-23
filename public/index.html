@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Umer | Full-stack developer</title><link rel="stylesheet" href="style.css"></head><body>
+<nav><div class="wrap"><a class="brand" href="#top"><b>Umer<span>✦</span></b></a><div class="nav-links"><a href="#work">Work <span>↘</span></a><a href="#about">About <span>↘</span></a><a href="#contact">Contact <span>↗</span></a></div></div></nav>
+<main class="wrap" id="top">
+<div class="hero"><div>
+<p class="eyebrow"><span class="status-dot"></span> 👋 Open to freelance projects</p>
+<h1><span>Hi, I’m</span><span>Umer<b>.</b></span></h1>
+<p class="lead">Full-stack developer in Lahore. I build web apps with MERN, Next.js and Django, and add AI where it solves a real problem.</p>
+<div class="hero-actions"><a class="btn" href="#work">View my work <span>↗</span></a><a class="text-link" href="#contact">Let’s talk <span>→</span></a></div></div>
+<div class="stage"><div class="screen" aria-hidden="true">
+<div class="screen-top"><span class="window-dots"><i></i><i></i><i></i></span><span>developer.js</span><span>✦</span></div>
+<div class="code"><p>const developer = {</p><p style="animation-delay:1s">&nbsp; name: <em>"Umer"</em>,</p><p style="animation-delay:2s">&nbsp; stack: [<em>"MERN"</em>, <em>"Django"</em>],</p><p style="animation-delay:3s">&nbsp; builds: <em>"useful things"</em>,</p><p style="animation-delay:4s">&nbsp; freelance: <strong>true</strong></p><p style="animation-delay:5s">};</p></div>
+<div class="screen-note">🚀 Turning ideas into digital experiences</div>
+</div></div></div>
+<section id="work" class="reveal"><p class="section-kicker">🧩 A few things I’ve built</p><h2>Selected work<span class="heading-dot">.</span></h2>
+<div class="filters"><button data-f="All" aria-pressed="true">All</button><button data-f="Web" aria-pressed="false">Web</button><button data-f="AI" aria-pressed="false">AI</button></div>
+<div class="grid" id="grid">Loading projects…</div></section>
+<section id="about" class="reveal about-section"><p class="section-kicker">🌱 A little about me</p><h2>Curious by nature.<br>Builder by choice<span class="heading-dot">.</span></h2><p class="lead">I’m a computer science student at FAST-NUCES. I freelance in ML and AI development and co-run Data Helix, a web development agency.</p>
+<!-- Replace # with your profile links -->
+<div class="social-links"><a class="social-link" href="#">GitHub <span>↗</span></a><a class="social-link" href="#">LinkedIn <span>↗</span></a><a class="social-link" href="#">Upwork <span>↗</span></a></div></section>
+<section id="contact" class="reveal contact-section"><div class="contact-copy"><p class="section-kicker">💬 Have an idea?</p><h2>Let’s make it<br>happen<span class="heading-dot">.</span></h2><p class="lead">Got a project in mind or just want to say hi? My inbox is always open.</p></div><form id="form">
+<input name="name" placeholder="Your name" aria-label="Your name" required maxlength="100">
+<input name="email" type="email" placeholder="Your email" aria-label="Your email" required maxlength="200">
+<textarea name="message" rows="5" placeholder="Your message" aria-label="Your message" required maxlength="3000"></textarea>
+<input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Send message <span>↗</span></button><p id="status" role="status"></p></form></section>
+</main><footer><div class="wrap"><span>Made with care in Lahore <span aria-hidden="true">💜</span></span><a href="#top" class="back-top">Back to top ↑</a></div></footer>
+<dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+  <div class="dialog-content">
+    <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+    <p class="project-type" id="dialog-type"></p>
+    <h2 id="dialog-title"></h2>
+    <p class="dialog-description" id="dialog-description"></p>
+    <p class="dialog-extra" id="dialog-extra" hidden></p>
+    <div class="project-tags" id="dialog-tags"></div>
+    <a class="btn dialog-live-link" id="dialog-live-link" target="_blank" rel="noopener noreferrer" hidden>Open live project <span>↗</span></a>
+    <p class="dialog-link-error" id="dialog-link-error" role="status" hidden></p>
+  </div>
+</dialog>
+<script src="app.js"></script></body></html>
